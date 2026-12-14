@@ -1,0 +1,89 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #06122e; }
+    #s5-bg { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; }
+    #s5-tint { position: absolute; inset: 0;
+      background: radial-gradient(ellipse at 50% 38%, rgba(30,62,135,0.7) 0%, rgba(11,31,75,0.9) 45%, rgba(6,18,46,0.98) 100%); }
+    #s5-rays { position: absolute; left: 40px; top: 220px; width: 1000px; height: 1000px; border-radius: 50%; opacity: 0;
+      background: repeating-conic-gradient(from 0deg, rgba(247,215,116,0.16) 0deg 6deg, rgba(247,215,116,0) 6deg 18deg);
+      -webkit-mask-image: radial-gradient(circle, #000 0%, rgba(0,0,0,0.6) 35%, rgba(0,0,0,0) 68%);
+      mask-image: radial-gradient(circle, #000 0%, rgba(0,0,0,0.6) 35%, rgba(0,0,0,0) 68%); }
+    #s5-kicker { position: absolute; left: 140px; top: 300px; width: 800px; text-align: center;
+      font-family: var(--font-sans); font-weight: 800; font-size: 32px; letter-spacing: 0.2em; color: #f7d774; }
+    #s5-old { position: absolute; left: 240px; top: 360px; width: 600px; text-align: center; }
+    #s5-old .lbl { font-family: var(--font-sans); font-weight: 700; font-size: 38px; letter-spacing: 0.12em; color: #9fd3f2; }
+    #s5-old .val { position: relative; display: inline-block; margin-top: 2px; font-family: var(--font-sans); font-weight: 900; font-size: 120px; line-height: 1; color: #fffdf8; }
+    #s5-strike { position: absolute; left: -20px; top: 50%; width: calc(100% + 40px); height: 14px; margin-top: -7px; border-radius: 7px;
+      background: linear-gradient(90deg, #ff4b5c, #d7263d); box-shadow: 0 0 18px rgba(215,38,61,0.8); transform-origin: 0 50%; }
+    #s5-new { position: absolute; left: 140px; top: 560px; width: 800px; height: 290px; text-align: center; overflow: hidden; }
+    #s5-new .row { display: inline-flex; align-items: flex-start; }
+    #s5-new .rm { font-family: var(--font-sans); font-weight: 900; font-size: 112px; line-height: 1; margin-top: 30px; margin-right: 8px; }
+    #s5-new .num { font-family: var(--font-sans); font-weight: 900; font-size: 260px; line-height: 0.95; letter-spacing: -0.02em; }
+    #s5-sweep { position: absolute; top: -30px; left: -420px; width: 140px; height: 340px; transform: rotate(18deg); mix-blend-mode: overlay;
+      background: linear-gradient(90deg, rgba(255,255,255,0) 0%, rgba(255,255,255,0.95) 50%, rgba(255,255,255,0) 100%); }
+    #s5-sahaja { position: absolute; left: 300px; top: 860px; width: 480px; height: 104px; display: flex; align-items: center; justify-content: center;
+      border-radius: 14px; transform: rotate(-3deg);
+      background: linear-gradient(180deg, #ff4b5c 0%, #d7263d 60%, #a5122a 100%);
+      box-shadow: 0 0 0 3px #f7d774, 0 14px 30px rgba(0,0,0,0.5); }
+    #s5-sahaja span { font-family: var(--font-sans); font-style: italic; font-weight: 900; font-size: 70px; color: #fffdf8; letter-spacing: 0.04em; text-shadow: 0 3px 0 #7a0d1d; }
+    #s5-jimat { position: absolute; left: 320px; top: 1000px; width: 440px; height: 88px; display: flex; align-items: center; justify-content: center; gap: 14px;
+      border-radius: 44px; background: rgba(6,18,46,0.85); box-shadow: 0 0 0 3px #d4af37, 0 10px 24px rgba(0,0,0,0.5); }
+    #s5-jimat .a { font-family: var(--font-sans); font-weight: 800; font-size: 40px; color: #fffdf8; letter-spacing: 0.06em; }
+    #s5-jimat .b { font-family: var(--font-sans); font-weight: 900; font-size: 48px; color: #f7d774; }
+    #s5-burst { position: absolute; inset: 0; pointer-events: none; }
+    .spark { position: absolute; left: 540px; top: 700px; width: 14px; height: 14px; border-radius: 50%;
+      background: radial-gradient(circle, #fffbe6 0%, #f7d774 40%, rgba(212,175,55,0) 72%); }
+  </style>
+  <div id="root" data-composition-id="s5-price" data-width="1080" data-height="1920">
+    <video id="s5-bg" class="clip" src="assets/footage/petals_pan_bg.mp4" data-start="0" data-duration="8" data-media-start="0" data-playback-rate="0.95" muted playsinline data-track-index="0"></video>
+    <div id="s5-tint"></div>
+    <div id="s5-rays" data-layout-ignore></div>
+    <div id="s5-burst" data-layout-ignore></div>
+
+    <div id="s5-kicker">PAKEJ MANDI BUNGA + SAUNA</div>
+    <div id="s5-old">
+      <div class="lbl">HARGA ASAL</div>
+      <div class="val">RM200<div id="s5-strike"></div></div>
+    </div>
+    <div id="s5-new" data-layout-allow-overflow>
+      <div class="row"><span class="rm gold-text emboss">RM</span><span class="num gold-text emboss">175</span></div>
+      <div id="s5-sweep"></div>
+    </div>
+    <div id="s5-sahaja"><span>SAHAJA!</span></div>
+    <div id="s5-jimat"><span class="a">JIMAT</span><span class="b">RM25</span></div>
+  </div>
+  <script>
+    (function () {
+      function mulberry32(a) { return function () { a |= 0; a = (a + 0x6d2b79f5) | 0; let t = Math.imul(a ^ (a >>> 15), 1 | a); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }; }
+      const rnd = mulberry32(175);
+      const box = document.getElementById("s5-burst");
+      const sparks = [];
+      for (let i = 0; i < 46; i++) {
+        const s = document.createElement("div"); s.className = "spark"; box.appendChild(s);
+        const a = rnd() * Math.PI * 2, r = 220 + rnd() * 520;
+        sparks.push({ el: s, dx: Math.cos(a) * r, dy: Math.sin(a) * r * 0.9 - 80, s: 0.5 + rnd() * 1.6, d: 1.2 + rnd() * 1.2 });
+      }
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#s5-kicker", { opacity: 0, y: -20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power2.out" }, 0.15);
+      // "Harga asal RM200"
+      tl.fromTo("#s5-old .lbl", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, 0.55);
+      tl.fromTo("#s5-old .val", { opacity: 0, scale: 0.7 }, { opacity: 1, scale: 1, duration: 0.4, ease: "back.out(2.2)" }, 1.16);
+      // red strike line, then the old price steps back
+      tl.fromTo("#s5-strike", { scaleX: 0, rotation: -8 }, { scaleX: 1, rotation: -8, duration: 0.28, ease: "power3.out" }, 1.92);
+      tl.to("#s5-old", { opacity: 0.55, scale: 0.86, y: -16, duration: 0.5, ease: "power2.inOut" }, 2.25);
+      // build-up rays then the RM175 hit (lands on the word "RM175" at 2.84 s)
+      tl.fromTo("#s5-rays", { opacity: 0, scale: 0.5, rotation: 0 }, { opacity: 1, scale: 1, rotation: 25, duration: 0.9, ease: "power2.out" }, 2.8);
+      tl.to("#s5-rays", { rotation: 70, duration: 4.3, ease: "none" }, 3.7);
+      tl.fromTo("#s5-new", { opacity: 0, scale: 2.2 }, { opacity: 1, scale: 1, duration: 0.32, ease: "power4.out" }, 2.82);
+      tl.fromTo("#s5-new .row", { scale: 1 }, { scale: 1.06, duration: 0.12, ease: "power1.out", yoyo: true, repeat: 1 }, 3.14);
+      sparks.forEach((s) => tl.fromTo(s.el, { x: 0, y: 0, scale: s.s, opacity: 1 }, { x: s.dx, y: s.dy, opacity: 0, duration: s.d, ease: "power3.out" }, 2.84));
+      tl.fromTo("#s5-sweep", { x: 0 }, { x: 1320, duration: 0.9, ease: "power2.inOut" }, 3.7);
+      // "sahaja!" + savings badge
+      tl.fromTo("#s5-sahaja", { opacity: 0, scale: 0.4, rotation: -14 }, { opacity: 1, scale: 1, rotation: -3, duration: 0.45, ease: "back.out(2.4)" }, 4.3);
+      tl.fromTo("#s5-jimat", { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.4, ease: "back.out(2)" }, 5.5);
+      tl.fromTo("#s5-sweep", { x: 0 }, { x: 1320, duration: 0.9, ease: "power2.inOut", immediateRender: false }, 6.3);
+      tl.to(["#s5-kicker", "#s5-old", "#s5-new", "#s5-sahaja", "#s5-jimat"], { opacity: 0, duration: 0.25, ease: "power2.in" }, 7.72);
+      window.__timelines["s5-price"] = tl;
+    })();
+  </script>
+</template>

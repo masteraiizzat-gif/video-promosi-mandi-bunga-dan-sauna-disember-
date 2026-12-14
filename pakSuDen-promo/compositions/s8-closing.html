@@ -1,0 +1,79 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden;
+      background: radial-gradient(ellipse at 30% 30%, #173a82 0%, #0b1f4b 45%, #06122e 100%); }
+    #s8-frame { position: absolute; left: 70px; top: 250px; width: 940px; height: 1060px; border-radius: 34px;
+      border: 2px solid rgba(212,175,55,0.55); box-shadow: inset 0 0 60px rgba(212,175,55,0.08); }
+    #s8-dust { position: absolute; inset: 0; pointer-events: none; }
+    .dust { position: absolute; width: 8px; height: 8px; border-radius: 50%; background: radial-gradient(circle, #fff6c9 0%, #f7d774 40%, rgba(212,175,55,0) 72%); }
+    #s8-logos { position: absolute; left: 130px; top: 296px; height: 150px; display: flex; gap: 22px; }
+    .s8-card { height: 150px; padding: 9px; border-radius: 18px; background: #ffffff; box-shadow: 0 0 0 2.5px #d4af37, 0 10px 24px rgba(0,0,0,0.45); }
+    .s8-card img { display: block; height: 132px; width: auto; }
+    #s8-rule { position: absolute; left: 130px; top: 470px; width: 6px; height: 300px; border-radius: 3px; background: linear-gradient(180deg, #f7d774, #9c7a1e); }
+    #s8-name { position: absolute; left: 160px; top: 470px; width: 720px; font-family: var(--font-sans); font-weight: 800; font-size: 31px; line-height: 1.26; color: #fffdf8; letter-spacing: 0.01em; }
+    #s8-name .big { display: inline-block; margin-top: 4px; font-size: 54px; font-weight: 900; line-height: 1.05; }
+    #s8-addr { position: absolute; left: 160px; top: 650px; width: 600px; font-family: var(--font-sans); font-weight: 500; font-size: 29px; line-height: 1.32; color: #d6e8f7; }
+    #s8-wa { position: absolute; left: 130px; top: 798px; height: 76px; display: flex; align-items: center; gap: 14px; }
+    #s8-wa svg { width: 60px; height: 60px; flex: none; }
+    #s8-wa span { font-family: var(--font-sans); font-weight: 900; font-size: 52px; color: #fffdf8; }
+    .s8-chip { position: absolute; left: 130px; height: 70px; padding: 0 28px; display: flex; align-items: center; border-radius: 35px;
+      font-family: var(--font-sans); font-weight: 900; font-size: 36px; letter-spacing: 0.02em; }
+    #s8-c1 { top: 900px; background: linear-gradient(180deg, #fff1b8 0%, #f2cd5e 50%, #c99a2b 100%); color: #0b1f4b; }
+    #s8-c2 { top: 985px; background: linear-gradient(180deg, #ff4b5c 0%, #d7263d 100%); color: #fffdf8; }
+    #s8-tag { position: absolute; left: 130px; top: 1080px; width: 650px; overflow: hidden; padding: 4px 0 10px; }
+    #s8-tag span { display: inline-block; font-family: var(--font-serif); font-style: italic; font-weight: 900; font-size: 50px; line-height: 1.1; }
+    #s8-sweep { position: absolute; top: -20px; left: -160px; width: 110px; height: 120px; transform: rotate(18deg); mix-blend-mode: overlay;
+      background: linear-gradient(90deg, rgba(255,255,255,0) 0%, rgba(255,255,255,0.95) 50%, rgba(255,255,255,0) 100%); }
+  </style>
+  <div id="root" data-composition-id="s8-closing" data-width="1080" data-height="1920">
+    <div id="s8-dust" data-layout-ignore></div>
+    <div id="s8-frame" data-layout-ignore></div>
+
+    <div id="s8-logos">
+      <div class="s8-card" id="s8-l1"><img src="assets/img/logo-paksuden.png" alt="Logo Pak Su Den" /></div>
+      <div class="s8-card" id="s8-l2"><img src="assets/img/logo-academy.png" alt="Logo Academy Pak Su Den" /></div>
+    </div>
+    <div id="s8-rule"></div>
+    <div id="s8-name">AKADEMIK &amp; PUSAT RAWATAN<br />TRADISIONAL &amp; KOMPLEMENTARI<br /><span class="big gold-text">PAK SU DEN</span></div>
+    <div id="s8-addr">22G, Jalan Permas 15/1,<br />Bandar Baru Permas Jaya, 81750 Masai,<br />Johor Bahru, Johor.</div>
+    <div id="s8-wa">
+      <svg viewBox="0 0 64 64" aria-label="WhatsApp">
+        <circle cx="32" cy="32" r="31" fill="#25d366"/>
+        <path d="M32 13c-10.6 0-19 8.2-19 18.3 0 3.5 1 6.8 2.8 9.6L13.4 50l9.4-2.4c2.7 1.5 5.9 2.3 9.2 2.3 10.6 0 19-8.2 19-18.3S42.6 13 32 13z" fill="#fffdf8"/>
+        <path d="M26.3 23.4c-.4-.9-.9-1-1.3-1h-1.1c-.4 0-1 .1-1.5.7-.5.6-2 2-2 4.8s2.1 5.6 2.4 6c.3.4 4.1 6.4 10.1 8.7 5 1.9 6 1.5 7.1 1.4 1.1-.1 3.5-1.4 4-2.8.5-1.4.5-2.6.3-2.8-.1-.2-.5-.4-1.1-.7s-3.5-1.7-4-1.9c-.5-.2-.9-.3-1.3.3-.4.6-1.5 1.9-1.8 2.3-.3.4-.7.4-1.2.1-.6-.3-2.5-.9-4.7-2.9-1.7-1.5-2.9-3.4-3.2-4-.3-.6 0-.9.3-1.2.3-.3.6-.7.9-1 .3-.4.4-.6.6-1 .2-.4.1-.7 0-1-.2-.3-1.3-3.1-1.8-4.3z" fill="#25d366"/>
+      </svg>
+      <span data-var-text="whatsapp">011-5446 0013</span>
+    </div>
+    <div id="s8-c1" class="s8-chip">RM175 SAHAJA</div>
+    <div id="s8-c2" class="s8-chip">24–27 DISEMBER 2026</div>
+    <div id="s8-tag" data-layout-allow-overflow><span class="gold-text">“Bukan Sekadar Rawatan”</span><div id="s8-sweep"></div></div>
+  </div>
+  <script>
+    (function () {
+      function mulberry32(a) { return function () { a |= 0; a = (a + 0x6d2b79f5) | 0; let t = Math.imul(a ^ (a >>> 15), 1 | a); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }; }
+      const rnd = mulberry32(88);
+      const box = document.getElementById("s8-dust");
+      const dust = [];
+      for (let i = 0; i < 34; i++) {
+        const d = document.createElement("div"); d.className = "dust"; box.appendChild(d);
+        dust.push({ el: d, x: rnd() * 1080, y: 150 + rnd() * 1600, dy: -80 - rnd() * 160, s: 0.5 + rnd() * 1.6, o: 0.25 + rnd() * 0.6 });
+      }
+      const tl = gsap.timeline({ paused: true });
+      dust.forEach((d) => tl.fromTo(d.el, { x: d.x, y: d.y, scale: d.s, opacity: 0 }, { y: d.y + d.dy, opacity: d.o, duration: 7.5, ease: "none" }, 0));
+      tl.fromTo("#s8-frame", { opacity: 0, scale: 1.04 }, { opacity: 1, scale: 1, duration: 0.8, ease: "power2.out" }, 0.05);
+      tl.fromTo("#s8-l1", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.5, ease: "back.out(1.8)" }, 0.2);
+      tl.fromTo("#s8-l2", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.5, ease: "back.out(1.8)" }, 0.32);
+      tl.fromTo("#s8-rule", { scaleY: 0, transformOrigin: "50% 0%" }, { scaleY: 1, duration: 0.6, ease: "power2.out" }, 0.55);
+      tl.fromTo("#s8-name", { opacity: 0, x: -24 }, { opacity: 1, x: 0, duration: 0.45, ease: "power2.out" }, 0.6);
+      tl.fromTo("#s8-addr", { opacity: 0, x: -24 }, { opacity: 1, x: 0, duration: 0.45, ease: "power2.out" }, 0.95);
+      tl.fromTo("#s8-wa", { opacity: 0, x: -24 }, { opacity: 1, x: 0, duration: 0.45, ease: "power2.out" }, 1.3);
+      tl.fromTo("#s8-c1", { opacity: 0, scale: 0.7 }, { opacity: 1, scale: 1, duration: 0.4, ease: "back.out(2)" }, 1.6);
+      tl.fromTo("#s8-c2", { opacity: 0, scale: 0.7 }, { opacity: 1, scale: 1, duration: 0.4, ease: "back.out(2)" }, 1.8);
+      // tagline lands on "bukan sekadar rawatan" (2.28 s)
+      tl.fromTo("#s8-tag span", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.6, ease: "power3.out" }, 2.1);
+      tl.fromTo("#s8-sweep", { x: 0 }, { x: 900, duration: 1.0, ease: "power2.inOut" }, 2.9);
+      tl.fromTo("#s8-sweep", { x: 0 }, { x: 900, duration: 1.0, ease: "power2.inOut", immediateRender: false }, 5.2);
+      window.__timelines["s8-closing"] = tl;
+    })();
+  </script>
+</template>

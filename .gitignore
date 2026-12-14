@@ -1,0 +1,6 @@
+pakSuDen-promo/.hyperframes/
+pakSuDen-promo/node_modules/
+pakSuDen-promo/.media/
+*.trf
+preview/.*hf-transaction*/
+preview/work-*/

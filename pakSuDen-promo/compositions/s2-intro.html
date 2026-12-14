@@ -1,0 +1,77 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #06122e; }
+    #s2-bg { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; }
+    #s2-tint { position: absolute; inset: 0;
+      background: radial-gradient(ellipse at 50% 32%, rgba(25,55,120,0.55) 0%, rgba(11,31,75,0.86) 50%, rgba(6,18,46,0.97) 100%); }
+    #s2-rays { position: absolute; left: 140px; top: 60px; width: 800px; height: 800px; border-radius: 50%; opacity: 0;
+      background: radial-gradient(circle, rgba(247,215,116,0.35) 0%, rgba(247,215,116,0.08) 40%, rgba(247,215,116,0) 70%); }
+    #s2-logos { position: absolute; left: 140px; top: 300px; width: 800px; height: 230px; display: flex; justify-content: center; align-items: center; gap: 34px; }
+    .s2-card { position: relative; height: 222px; padding: 12px; border-radius: 26px; overflow: hidden;
+      background: linear-gradient(160deg, #ffffff 0%, #f4f7fb 100%);
+      box-shadow: 0 0 0 3px #d4af37, 0 0 0 7px rgba(212,175,55,0.25), 0 18px 40px rgba(0,0,0,0.5); }
+    .s2-card img { display: block; height: 198px; width: auto; }
+    .s2-sweep { position: absolute; top: -40px; left: -160px; width: 110px; height: 320px; transform: rotate(20deg);
+      background: linear-gradient(90deg, rgba(255,255,255,0) 0%, rgba(255,246,210,0.85) 50%, rgba(255,255,255,0) 100%); }
+    #s2-ribbon { position: absolute; left: 170px; top: 590px; width: 740px; height: 78px; display: flex; align-items: center; justify-content: center;
+      border-radius: 40px; background: linear-gradient(180deg, #fff1b8 0%, #f2cd5e 45%, #c99a2b 100%);
+      box-shadow: 0 8px 24px rgba(0,0,0,0.45), inset 0 2px 0 rgba(255,255,255,0.6); }
+    #s2-ribbon span { font-family: var(--font-sans); font-weight: 900; font-size: 40px; letter-spacing: 0.04em; color: #0b1f4b; }
+    #s2-pakej { position: absolute; left: 140px; top: 668px; width: 800px; text-align: center; }
+    #s2-pakej .k { font-family: var(--font-sans); font-weight: 800; font-size: 54px; letter-spacing: 0.18em; color: #fffdf8; }
+    #s2-pakej .m { display: inline-block; margin-top: 4px; font-family: var(--font-sans); font-weight: 900; font-size: 82px; line-height: 1.05; white-space: nowrap; }
+    #s2-sauna { position: absolute; left: 330px; top: 852px; width: 420px; height: 104px; display: flex; align-items: center; justify-content: center;
+      border-radius: 54px; background: linear-gradient(180deg, #4f8fe0 0%, #1d4fa8 55%, #0e2f73 100%);
+      box-shadow: 0 0 0 3px #d4af37, 0 12px 30px rgba(0,0,0,0.5); }
+    #s2-sauna span { font-family: var(--font-sans); font-weight: 900; font-size: 68px; color: #fffdf8; letter-spacing: 0.02em; text-shadow: 0 3px 0 #0b1f4b; }
+    #s2-dust { position: absolute; inset: 0; pointer-events: none; }
+    .dust { position: absolute; width: 8px; height: 8px; border-radius: 50%; background: radial-gradient(circle, #fff6c9 0%, #f7d774 40%, rgba(212,175,55,0) 72%); }
+  </style>
+  <div id="root" data-composition-id="s2-intro" data-width="1080" data-height="1920">
+    <video id="s2-bg" class="clip" src="assets/footage/bath_full_bg.mp4" data-start="0" data-duration="6.2" data-media-start="0.5" muted playsinline data-track-index="0"></video>
+    <div id="s2-tint"></div>
+    <div id="s2-rays" data-layout-ignore></div>
+    <div id="s2-dust" data-layout-ignore></div>
+
+    <div id="s2-logos">
+      <div id="s2-card1" class="s2-card"><img src="assets/img/logo-paksuden.png" alt="Logo Pak Su Den" /><div class="s2-sweep" data-layout-ignore></div></div>
+      <div id="s2-card2" class="s2-card"><img src="assets/img/logo-academy.png" alt="Logo Academy Pak Su Den" /><div class="s2-sweep" data-layout-ignore></div></div>
+    </div>
+    <div id="s2-ribbon"><span>PROMOSI AKHIR TAHUN 2026</span></div>
+    <div id="s2-pakej">
+      <div class="k">PAKEJ</div>
+      <span class="m gold-text emboss">MANDI BUNGA</span>
+    </div>
+    <div id="s2-sauna"><span>+ SAUNA</span></div>
+  </div>
+  <script>
+    (function () {
+      function mulberry32(a) { return function () { a |= 0; a = (a + 0x6d2b79f5) | 0; let t = Math.imul(a ^ (a >>> 15), 1 | a); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }; }
+      const rnd = mulberry32(42);
+      const box = document.getElementById("s2-dust");
+      const dust = [];
+      for (let i = 0; i < 40; i++) {
+        const d = document.createElement("div"); d.className = "dust"; box.appendChild(d);
+        dust.push({ el: d, x: rnd() * 1080, y: 200 + rnd() * 1300, dy: -120 - rnd() * 220, s: 0.6 + rnd() * 1.8, o: 0.3 + rnd() * 0.7 });
+      }
+      const tl = gsap.timeline({ paused: true });
+      dust.forEach((d) => tl.fromTo(d.el, { x: d.x, y: d.y, scale: d.s, opacity: 0 }, { y: d.y + d.dy, opacity: d.o, duration: 6.2, ease: "none" }, 0));
+      tl.fromTo("#s2-tint", { opacity: 1 }, { opacity: 1, duration: 0.1 }, 0);
+      // Logo reveal with golden glow and light sweep
+      tl.fromTo("#s2-rays", { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1.1, duration: 1.2, ease: "power2.out" }, 0.45);
+      tl.fromTo("#s2-card1", { opacity: 0, scale: 0.82, y: 40 }, { opacity: 1, scale: 1, y: 0, duration: 0.7, ease: "back.out(1.6)" }, 0.5);
+      tl.fromTo("#s2-card2", { opacity: 0, scale: 0.82, y: 40 }, { opacity: 1, scale: 1, y: 0, duration: 0.7, ease: "back.out(1.6)" }, 0.62);
+      tl.fromTo("#s2-card1 .s2-sweep", { x: 0 }, { x: 560, duration: 0.8, ease: "power2.inOut" }, 1.3);
+      tl.fromTo("#s2-card2 .s2-sweep", { x: 0 }, { x: 420, duration: 0.7, ease: "power2.inOut" }, 1.42);
+      // Ribbon + package title, synced to "Jom nikmati mandi bunga bersama sauna"
+      tl.fromTo("#s2-ribbon", { opacity: 0, scaleX: 0.2 }, { opacity: 1, scaleX: 1, duration: 0.45, ease: "power3.out" }, 1.75);
+      tl.fromTo("#s2-pakej .k", { opacity: 0, scale: 1.25 }, { opacity: 1, scale: 1, duration: 0.6, ease: "power2.out" }, 2.25);
+      tl.fromTo("#s2-pakej .m", { opacity: 0, scale: 1.35, y: 10 }, { opacity: 1, scale: 1, y: 0, duration: 0.5, ease: "power3.out" }, 2.75);
+      tl.fromTo("#s2-sauna", { opacity: 0, y: 60, scale: 0.7 }, { opacity: 1, y: 0, scale: 1, duration: 0.5, ease: "back.out(2)" }, 3.75);
+      // slow push and exit
+      tl.fromTo("#s2-logos", { y: 0 }, { y: -12, duration: 5.85, ease: "none" }, 0);
+      tl.to(["#s2-logos", "#s2-ribbon", "#s2-pakej", "#s2-sauna"], { opacity: 0, y: -30, duration: 0.25, ease: "power2.in" }, 5.9);
+      window.__timelines["s2-intro"] = tl;
+    })();
+  </script>
+</template>

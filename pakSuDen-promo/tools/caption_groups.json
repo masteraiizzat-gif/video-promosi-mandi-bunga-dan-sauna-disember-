@@ -1,0 +1,478 @@
+[
+ {
+  "line": "vo1",
+  "words": [
+   {
+    "text": "Korang",
+    "start": 0.3,
+    "end": 0.68
+   },
+   {
+    "text": "tahu",
+    "start": 0.68,
+    "end": 0.86
+   },
+   {
+    "text": "tak,",
+    "start": 0.86,
+    "end": 1.32
+   }
+  ],
+  "start": 0.3,
+  "end": 1.32,
+  "show": 0.22,
+  "hide": 1.4
+ },
+ {
+  "line": "vo1",
+  "words": [
+   {
+    "text": "hujung",
+    "start": 1.5,
+    "end": 1.76
+   },
+   {
+    "text": "tahun",
+    "start": 1.76,
+    "end": 2.02
+   },
+   {
+    "text": "ni",
+    "start": 2.02,
+    "end": 2.36
+   }
+  ],
+  "start": 1.5,
+  "end": 2.36,
+  "show": 1.42,
+  "hide": 2.26
+ },
+ {
+  "line": "vo1",
+  "words": [
+   {
+    "text": "masa",
+    "start": 2.36,
+    "end": 2.76
+   },
+   {
+    "text": "terbaik",
+    "start": 2.76,
+    "end": 3.48
+   }
+  ],
+  "start": 2.36,
+  "end": 3.48,
+  "show": 2.28,
+  "hide": 3.38
+ },
+ {
+  "line": "vo1",
+  "words": [
+   {
+    "text": "untuk",
+    "start": 3.48,
+    "end": 3.68
+   },
+   {
+    "text": "manjakan",
+    "start": 3.68,
+    "end": 4.06
+   },
+   {
+    "text": "diri.",
+    "start": 4.06,
+    "end": 4.82
+   }
+  ],
+  "start": 3.48,
+  "end": 4.82,
+  "show": 3.4,
+  "hide": 5.17
+ },
+ {
+  "line": "vo2",
+  "words": [
+   {
+    "text": "Jom",
+    "start": 7.06,
+    "end": 7.14
+   },
+   {
+    "text": "nikmati",
+    "start": 7.14,
+    "end": 7.6
+   }
+  ],
+  "start": 7.06,
+  "end": 7.6,
+  "show": 6.98,
+  "hide": 7.5
+ },
+ {
+  "line": "vo2",
+  "words": [
+   {
+    "text": "mandi",
+    "start": 7.6,
+    "end": 8.0
+   },
+   {
+    "text": "bunga",
+    "start": 8.0,
+    "end": 8.24
+   },
+   {
+    "text": "bersama",
+    "start": 8.24,
+    "end": 8.7
+   },
+   {
+    "text": "sauna",
+    "start": 8.7,
+    "end": 9.04
+   }
+  ],
+  "start": 7.6,
+  "end": 9.04,
+  "show": 7.52,
+  "hide": 8.94
+ },
+ {
+  "line": "vo2",
+  "words": [
+   {
+    "text": "di",
+    "start": 9.04,
+    "end": 9.42
+   },
+   {
+    "text": "Pak",
+    "start": 9.42,
+    "end": 9.62
+   },
+   {
+    "text": "Su Den.",
+    "start": 9.62,
+    "end": 10.2
+   }
+  ],
+  "start": 9.04,
+  "end": 10.2,
+  "show": 8.96,
+  "hide": 10.55
+ },
+ {
+  "line": "vo3",
+  "words": [
+   {
+    "text": "Harga",
+    "start": 27.1,
+    "end": 27.36
+   },
+   {
+    "text": "asal",
+    "start": 27.36,
+    "end": 27.74
+   },
+   {
+    "text": "RM200,",
+    "start": 27.74,
+    "end": 28.3
+   }
+  ],
+  "start": 27.1,
+  "end": 28.3,
+  "show": 27.02,
+  "hide": 28.64
+ },
+ {
+  "line": "vo3",
+  "words": [
+   {
+    "text": "kini",
+    "start": 28.74,
+    "end": 29.06
+   },
+   {
+    "text": "hanya",
+    "start": 29.06,
+    "end": 29.34
+   },
+   {
+    "text": "RM175",
+    "start": 29.34,
+    "end": 30.86
+   },
+   {
+    "text": "sahaja.",
+    "start": 30.86,
+    "end": 31.46
+   }
+  ],
+  "start": 28.74,
+  "end": 31.46,
+  "show": 28.66,
+  "hide": 31.81
+ },
+ {
+  "line": "vo4",
+  "words": [
+   {
+    "text": "Promosi",
+    "start": 35.12,
+    "end": 35.5
+   },
+   {
+    "text": "4",
+    "start": 35.5,
+    "end": 35.9
+   },
+   {
+    "text": "hari,",
+    "start": 35.9,
+    "end": 36.28
+   }
+  ],
+  "start": 35.12,
+  "end": 36.28,
+  "show": 35.04,
+  "hide": 36.46
+ },
+ {
+  "line": "vo4",
+  "words": [
+   {
+    "text": "24",
+    "start": 36.56,
+    "end": 36.96
+   },
+   {
+    "text": "hingga",
+    "start": 36.96,
+    "end": 37.58
+   },
+   {
+    "text": "27",
+    "start": 37.58,
+    "end": 38.06
+   },
+   {
+    "text": "Disember.",
+    "start": 38.06,
+    "end": 38.74
+   }
+  ],
+  "start": 36.56,
+  "end": 38.74,
+  "show": 36.48,
+  "hide": 39.09
+ },
+ {
+  "line": "vo5",
+  "words": [
+   {
+    "text": "Khas",
+    "start": 39.4,
+    "end": 39.52
+   },
+   {
+    "text": "untuk",
+    "start": 39.52,
+    "end": 39.88
+   },
+   {
+    "text": "lelaki",
+    "start": 39.88,
+    "end": 40.36
+   },
+   {
+    "text": "dan",
+    "start": 40.36,
+    "end": 40.58
+   },
+   {
+    "text": "wanita.",
+    "start": 40.58,
+    "end": 41.12
+   }
+  ],
+  "start": 39.4,
+  "end": 41.12,
+  "show": 39.32,
+  "hide": 41.47
+ },
+ {
+  "line": "vo6",
+  "words": [
+   {
+    "text": "Jom",
+    "start": 42.9,
+    "end": 43.1
+   },
+   {
+    "text": "tempah",
+    "start": 43.1,
+    "end": 43.44
+   },
+   {
+    "text": "slot",
+    "start": 43.44,
+    "end": 43.58
+   },
+   {
+    "text": "sekarang",
+    "start": 43.58,
+    "end": 44.0
+   }
+  ],
+  "start": 42.9,
+  "end": 44.0,
+  "show": 42.82,
+  "hide": 43.9
+ },
+ {
+  "line": "vo6",
+  "words": [
+   {
+    "text": "di",
+    "start": 44.0,
+    "end": 44.22
+   },
+   {
+    "text": "Akademik",
+    "start": 44.22,
+    "end": 44.72
+   },
+   {
+    "text": "dan",
+    "start": 44.72,
+    "end": 44.92
+   },
+   {
+    "text": "Pusat",
+    "start": 44.92,
+    "end": 45.26
+   },
+   {
+    "text": "Rawatan",
+    "start": 45.26,
+    "end": 45.64
+   }
+  ],
+  "start": 44.0,
+  "end": 45.64,
+  "show": 43.92,
+  "hide": 45.54
+ },
+ {
+  "line": "vo6",
+  "words": [
+   {
+    "text": "Tradisional",
+    "start": 45.64,
+    "end": 46.22
+   },
+   {
+    "text": "dan",
+    "start": 46.22,
+    "end": 46.46
+   },
+   {
+    "text": "Komplementari",
+    "start": 46.46,
+    "end": 47.16
+   }
+  ],
+  "start": 45.64,
+  "end": 47.16,
+  "show": 45.56,
+  "hide": 47.06
+ },
+ {
+  "line": "vo6",
+  "words": [
+   {
+    "text": "Pak",
+    "start": 47.16,
+    "end": 47.48
+   },
+   {
+    "text": "Su Den,",
+    "start": 47.48,
+    "end": 47.96
+   }
+  ],
+  "start": 47.16,
+  "end": 47.96,
+  "show": 47.08,
+  "hide": 48.02
+ },
+ {
+  "line": "vo6",
+  "words": [
+   {
+    "text": "Permas Jaya,",
+    "start": 48.12,
+    "end": 48.72
+   },
+   {
+    "text": "Johor",
+    "start": 48.88,
+    "end": 49.14
+   },
+   {
+    "text": "Bahru.",
+    "start": 49.14,
+    "end": 49.46
+   }
+  ],
+  "start": 48.12,
+  "end": 49.46,
+  "show": 48.04,
+  "hide": 49.81
+ },
+ {
+  "line": "vo7",
+  "words": [
+   {
+    "text": "Pak",
+    "start": 50.7,
+    "end": 50.92
+   },
+   {
+    "text": "Su Den,",
+    "start": 50.92,
+    "end": 51.6
+   }
+  ],
+  "start": 50.7,
+  "end": 51.6,
+  "show": 50.62,
+  "hide": 51.68
+ },
+ {
+  "line": "vo7",
+  "words": [
+   {
+    "text": "bukan",
+    "start": 51.78,
+    "end": 52.08
+   },
+   {
+    "text": "sekadar",
+    "start": 52.08,
+    "end": 52.54
+   },
+   {
+    "text": "rawatan.",
+    "start": 52.54,
+    "end": 52.94
+   }
+  ],
+  "start": 51.78,
+  "end": 52.94,
+  "show": 51.7,
+  "hide": 53.29
+ }
+]
