@@ -3,28 +3,31 @@
     #root { position: absolute; inset: 0; overflow: hidden; background: #1a0d04; }
     .s4-shot { position: absolute; inset: 0; transform-origin: 50% 50%; }
     .s4-shot video { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; }
-    #s4-top { position: absolute; left: 0; top: 0; width: 1080px; height: 900px;
-      background: linear-gradient(180deg, rgba(20,10,2,0.85) 0%, rgba(20,10,2,0.45) 55%, rgba(20,10,2,0) 100%); }
+    #s4-top { position: absolute; left: 0; top: 820px; width: 1080px; height: 640px;
+      background: linear-gradient(180deg, rgba(20,10,2,0) 0%, rgba(20,10,2,0.62) 30%, rgba(20,10,2,0.62) 70%, rgba(20,10,2,0) 100%); }
     #s4-glow { position: absolute; left: -200px; top: 500px; width: 1100px; height: 1100px; border-radius: 50%; mix-blend-mode: screen; opacity: 0.0;
       background: radial-gradient(circle, rgba(245,166,35,0.55) 0%, rgba(245,166,35,0.18) 40%, rgba(245,166,35,0) 70%); }
     #s4-motes { position: absolute; inset: 0; pointer-events: none; }
     .mote { position: absolute; width: 10px; height: 10px; border-radius: 50%;
       background: radial-gradient(circle, rgba(255,226,160,0.95) 0%, rgba(245,166,35,0.5) 45%, rgba(245,166,35,0) 72%); }
-    #s4-kicker { position: absolute; left: 140px; top: 312px; width: 800px; text-align: center;
+    #s4-kicker { position: absolute; left: 120px; top: 952px; width: 660px; text-align: center;
       font-family: var(--font-sans); font-weight: 800; font-size: 32px; letter-spacing: 0.42em; color: #f5c56b; }
-    .s4-word { position: absolute; left: 140px; top: 372px; width: 800px; text-align: center; opacity: 0;
+    .s4-word { position: absolute; left: 120px; top: 1006px; width: 660px; text-align: center; opacity: 0;
       font-family: var(--font-sans); font-weight: 900; font-size: 92px; line-height: 1.02; color: #fffdf8; }
     .s4-word .g { display: inline-block; }
-    .s4-line { position: absolute; left: 390px; top: 600px; width: 300px; height: 3px;
+    .s4-line { position: absolute; left: 300px; top: 1226px; width: 300px; height: 3px;
       background: linear-gradient(90deg, rgba(245,166,35,0), #f5c56b, rgba(245,166,35,0)); }
     #s4-flash { position: absolute; inset: 0; background: #ffd9a0; opacity: 0; }
   </style>
   <div id="root" data-composition-id="s4-sauna" data-width="1080" data-height="1920">
     <div id="s4-w1" class="s4-shot">
-      <video id="s4-v1" class="clip" src="assets/footage/sauna_a.mp4" data-start="0" data-duration="3.5" data-media-start="0" muted playsinline data-track-index="0"></video>
+      <video id="s4-v1" class="clip" src="assets/footage/sauna_a.mp4" data-start="0" data-duration="2" data-media-start="0" muted playsinline data-track-index="0"></video>
     </div>
     <div id="s4-w2" class="s4-shot">
-      <video id="s4-v2" class="clip" src="assets/footage/sauna_b.mp4" data-start="3.5" data-duration="4" data-media-start="0.1" muted playsinline data-track-index="0"></video>
+      <video id="s4-v2" class="clip" src="assets/footage/man_sauna_exit.mp4" data-start="2" data-duration="3.9" data-media-start="0" muted playsinline data-track-index="0"></video>
+    </div>
+    <div id="s4-w3" class="s4-shot">
+      <video id="s4-v3" class="clip" src="assets/footage/man_tub_lie_b.mp4" data-start="5.9" data-duration="1.6" data-media-start="0.3" muted playsinline data-track-index="0"></video>
     </div>
     <div id="s4-glow" data-layout-ignore></div>
     <div id="s4-motes" data-layout-ignore></div>
@@ -52,10 +55,13 @@
       tl.fromTo("#s4-glow", { opacity: 0.25, scale: 0.9 }, { opacity: 0.6, scale: 1.05, duration: 3.6, ease: "sine.inOut" }, 0);
       tl.to("#s4-glow", { opacity: 0.3, scale: 0.95, duration: 3.9, ease: "sine.inOut" }, 3.6);
       // slow dolly
-      tl.fromTo("#s4-w1", { scale: 1.12, x: 30 }, { scale: 1.04, x: -10, duration: 3.5, ease: "none" }, 0);
-      tl.fromTo("#s4-w2", { scale: 1.04 }, { scale: 1.12, duration: 4, ease: "none" }, 3.5);
-      tl.fromTo("#s4-flash", { opacity: 0 }, { opacity: 0.5, duration: 0.08, ease: "none" }, 3.44);
-      tl.to("#s4-flash", { opacity: 0, duration: 0.3, ease: "power2.out" }, 3.52);
+      tl.fromTo("#s4-w1", { scale: 1.12, x: 30 }, { scale: 1.04, x: -10, duration: 2, ease: "none" }, 0);
+      tl.fromTo("#s4-w2", { scale: 1.02 }, { scale: 1.1, duration: 3.9, ease: "none" }, 2);
+      tl.fromTo("#s4-w3", { scale: 1.12 }, { scale: 1.04, duration: 1.6, ease: "power1.out" }, 5.9);
+      tl.fromTo("#s4-flash", { opacity: 0 }, { opacity: 0.5, duration: 0.08, ease: "none" }, 1.94);
+      tl.to("#s4-flash", { opacity: 0, duration: 0.3, ease: "power2.out" }, 2.02);
+      tl.fromTo("#s4-flash", { opacity: 0 }, { opacity: 0.45, duration: 0.08, ease: "none", immediateRender: false }, 5.84);
+      tl.to("#s4-flash", { opacity: 0, duration: 0.3, ease: "power2.out" }, 5.92);
       // copy
       tl.fromTo("#s4-kicker", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.8, ease: "power2.out" }, 0.15);
       tl.fromTo("#s4-line", { scaleX: 0 }, { scaleX: 1, duration: 0.7, ease: "power2.out" }, 0.5);

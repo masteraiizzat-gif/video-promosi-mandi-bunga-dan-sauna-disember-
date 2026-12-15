@@ -33,6 +33,13 @@
     #s5-burst { position: absolute; inset: 0; pointer-events: none; }
     .spark { position: absolute; left: 540px; top: 700px; width: 14px; height: 14px; border-radius: 50%;
       background: radial-gradient(circle, #fffbe6 0%, #f7d774 40%, rgba(212,175,55,0) 72%); }
+    /* lower footage band (real footage montage) */
+    #s5-band { position: absolute; left: 0; top: 1100px; width: 1080px; height: 820px; overflow: hidden;
+      -webkit-mask-image: linear-gradient(180deg, rgba(0,0,0,0) 0px, #000 280px); mask-image: linear-gradient(180deg, rgba(0,0,0,0) 0px, #000 280px); }
+    .s5-bshot { position: absolute; inset: 0; transform-origin: 50% 40%; }
+    .s5-bshot video { position: absolute; left: 0; top: 0; width: 1080px; height: 820px; object-fit: cover; }
+    #s5-bflash { position: absolute; inset: 0; background: #fff6dc; opacity: 0; }
+    #s5-bshade { position: absolute; left: 0; bottom: 0; width: 1080px; height: 300px; background: linear-gradient(0deg, rgba(6,18,46,0.6), rgba(6,18,46,0)); }
   </style>
   <div id="root" data-composition-id="s5-price" data-width="1080" data-height="1920">
     <video id="s5-bg" class="clip" src="assets/footage/petals_pan_bg.mp4" data-start="0" data-duration="8" data-media-start="0" data-playback-rate="0.95" muted playsinline data-track-index="0"></video>
@@ -40,6 +47,13 @@
     <div id="s5-rays" data-layout-ignore></div>
     <div id="s5-burst" data-layout-ignore></div>
 
+    <div id="s5-band" data-layout-ignore>
+      <div id="s5-b1" class="s5-bshot"><video id="s5-bv1" class="clip" src="assets/footage/petals_pan.mp4" data-start="0" data-duration="2.8" data-media-start="0.5" muted playsinline data-track-index="1" style="object-position: 50% 50%"></video></div>
+      <div id="s5-b2" class="s5-bshot"><video id="s5-bv2" class="clip" src="assets/footage/man_tub_lie_a.mp4" data-start="2.8" data-duration="2.6" data-media-start="0.6" muted playsinline data-track-index="1" style="object-position: 50% 68%"></video></div>
+      <div id="s5-b3" class="s5-bshot"><video id="s5-bv3" class="clip" src="assets/footage/sauna_a.mp4" data-start="5.4" data-duration="2.6" data-media-start="0.4" muted playsinline data-track-index="1" style="object-position: 50% 50%"></video></div>
+      <div id="s5-bshade"></div>
+      <div id="s5-bflash"></div>
+    </div>
     <div id="s5-kicker">PAKEJ MANDI BUNGA + SAUNA</div>
     <div id="s5-old">
       <div class="lbl">HARGA ASAL</div>
@@ -83,6 +97,15 @@
       tl.fromTo("#s5-jimat", { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.4, ease: "back.out(2)" }, 5.5);
       tl.fromTo("#s5-sweep", { x: 0 }, { x: 1320, duration: 0.9, ease: "power2.inOut", immediateRender: false }, 6.3);
       tl.to(["#s5-kicker", "#s5-old", "#s5-new", "#s5-sahaja", "#s5-jimat"], { opacity: 0, duration: 0.25, ease: "power2.in" }, 7.72);
+      // lower footage band: slow push on each shot, warm flash on the cuts
+      tl.fromTo("#s5-b1", { scale: 1.12 }, { scale: 1.02, duration: 2.8, ease: "power1.out" }, 0);
+      tl.fromTo("#s5-b2", { scale: 1.12 }, { scale: 1.02, duration: 2.6, ease: "power1.out" }, 2.8);
+      tl.fromTo("#s5-bflash", { opacity: 0 }, { opacity: 0.6, duration: 0.06, ease: "none", immediateRender: false }, 2.74);
+      tl.to("#s5-bflash", { opacity: 0, duration: 0.3, ease: "power2.out" }, 2.8);
+      tl.fromTo("#s5-b3", { scale: 1.12 }, { scale: 1.02, duration: 2.6, ease: "power1.out" }, 5.4);
+      tl.fromTo("#s5-bflash", { opacity: 0 }, { opacity: 0.6, duration: 0.06, ease: "none", immediateRender: false }, 5.34);
+      tl.to("#s5-bflash", { opacity: 0, duration: 0.3, ease: "power2.out" }, 5.4);
+      tl.fromTo("#s5-band", { opacity: 0, y: 60 }, { opacity: 1, y: 0, duration: 0.6, ease: "power2.out" }, 0);
       window.__timelines["s5-price"] = tl;
     })();
   </script>

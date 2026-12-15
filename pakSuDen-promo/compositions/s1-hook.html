@@ -14,7 +14,7 @@
     #s1-q .kicker { display: inline-block; margin-bottom: 18px; font-family: var(--font-serif); font-style: italic; font-weight: 700; font-size: 46px; color: #f7d774; }
     #s1-a { top: 360px; opacity: 0; }
     #s1-a .l1 { font-family: var(--font-sans); font-weight: 800; font-size: 62px; line-height: 1.08; color: #fffdf8; }
-    #s1-a .l2 { display: inline-block; margin-top: 10px; font-family: var(--font-sans); font-weight: 900; font-size: 104px; line-height: 1.0; }
+    #s1-a .l2 { display: inline-block; margin-top: 10px; font-family: var(--font-sans); font-weight: 900; font-size: 104px; line-height: 1.12; }
     .s1-rule { width: 220px; height: 4px; margin: 22px auto 0; background: linear-gradient(90deg, rgba(212,175,55,0), #f7d774, rgba(212,175,55,0)); }
     #s1-petals { position: absolute; inset: 0; pointer-events: none; }
     .petal { position: absolute; width: 34px; height: 22px; border-radius: 70% 0 70% 0; opacity: 0.9;
@@ -26,10 +26,13 @@
       <video id="s1-v1" class="clip" src="assets/footage/hook_petal_drop.mp4" data-start="0" data-duration="1.7" data-media-start="0.3" muted playsinline data-track-index="0"></video>
     </div>
     <div id="s1-w2" class="s1-shot">
-      <video id="s1-v2" class="clip" src="assets/footage/hook_sauna.mp4" data-start="1.7" data-duration="1.3" data-media-start="0.1" muted playsinline data-track-index="0"></video>
+      <video id="s1-v2" class="clip" src="assets/footage/hook_sauna.mp4" data-start="1.7" data-duration="0.9" data-media-start="0.1" muted playsinline data-track-index="0"></video>
     </div>
     <div id="s1-w3" class="s1-shot">
-      <video id="s1-v3" class="clip" src="assets/footage/hook_petal_pov.mp4" data-start="3" data-duration="1.8" data-media-start="0.6" muted playsinline data-track-index="0"></video>
+      <video id="s1-v3" class="clip" src="assets/footage/man_tub_sit.mp4" data-start="2.6" data-duration="1.1" data-media-start="2.4" muted playsinline data-track-index="0"></video>
+    </div>
+    <div id="s1-w4" class="s1-shot">
+      <video id="s1-v4" class="clip" src="assets/footage/hook_petal_pov.mp4" data-start="3.7" data-duration="1.1" data-media-start="1.0" muted playsinline data-track-index="0"></video>
     </div>
     <div id="s1-top"></div>
     <div id="s1-bottom"></div>
@@ -68,13 +71,19 @@
       });
       // slow cinematic push on every shot
       tl.fromTo("#s1-w1", { scale: 1.12 }, { scale: 1.02, duration: 1.7, ease: "power2.out" }, 0);
-      tl.fromTo("#s1-w2", { scale: 1.16, x: 30 }, { scale: 1.06, x: -10, duration: 1.3, ease: "power1.out" }, 1.7);
-      tl.fromTo("#s1-w3", { scale: 1.04 }, { scale: 1.14, duration: 1.8, ease: "none" }, 3.0);
+      tl.fromTo("#s1-w2", { scale: 1.16, x: 30 }, { scale: 1.06, x: -10, duration: 0.9, ease: "power1.out" }, 1.7);
+      tl.fromTo("#s1-w3", { scale: 1.12 }, { scale: 1.02, duration: 1.1, ease: "power1.out" }, 2.6);
+      tl.fromTo("#s1-w4", { scale: 1.04 }, { scale: 1.14, duration: 1.1, ease: "none" }, 3.7);
+      // top shade eases off while the bather shot is up
+      tl.to("#s1-top", { opacity: 0.6, duration: 0.2, ease: "power1.out" }, 2.6);
+      tl.to("#s1-top", { opacity: 1, duration: 0.2, ease: "power1.in" }, 3.6);
       // golden flashes on the cuts
       tl.fromTo("#s1-flash", { opacity: 0.0 }, { opacity: 0.85, duration: 0.06, ease: "none" }, 1.64);
       tl.to("#s1-flash", { opacity: 0, duration: 0.28, ease: "power2.out" }, 1.7);
-      tl.fromTo("#s1-flash", { opacity: 0.0 }, { opacity: 0.7, duration: 0.06, ease: "none", immediateRender: false }, 2.94);
-      tl.to("#s1-flash", { opacity: 0, duration: 0.28, ease: "power2.out" }, 3.0);
+      tl.fromTo("#s1-flash", { opacity: 0.0 }, { opacity: 0.7, duration: 0.06, ease: "none", immediateRender: false }, 2.54);
+      tl.to("#s1-flash", { opacity: 0, duration: 0.28, ease: "power2.out" }, 2.6);
+      tl.fromTo("#s1-flash", { opacity: 0.0 }, { opacity: 0.7, duration: 0.06, ease: "none", immediateRender: false }, 3.64);
+      tl.to("#s1-flash", { opacity: 0, duration: 0.28, ease: "power2.out" }, 3.7);
       // Hook line is on screen at frame 0 (thumbnail), lands with an impact settle
       tl.fromTo("#s1-q", { scale: 1.1, opacity: 1 }, { scale: 1, duration: 0.45, ease: "power3.out" }, 0);
       tl.fromTo("#s1-q .s1-rule", { scaleX: 0 }, { scaleX: 1, duration: 0.6, ease: "power2.out" }, 0.2);

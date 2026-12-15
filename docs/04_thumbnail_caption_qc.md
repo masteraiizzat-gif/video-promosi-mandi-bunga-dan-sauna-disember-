@@ -2,11 +2,14 @@
 
 ## 4.1 Cadangan thumbnail (fail dalam `preview/`)
 
-| Pilihan | Fail | Bila digunakan |
+| Pilihan | Fail (v2) | Bila digunakan |
 |---|---|---|
-| **B · Harga (disyorkan)** | `thumbnail_B_harga.jpg` | Paling jelas untuk jualan: RM200 dipotong, **RM175 SAHAJA!**, JIMAT RM25. Sesuai sebagai *cover* Reels/TikTok dan WhatsApp Status |
-| A · Hook | `thumbnail_A_hook.jpg` | Bingkai pertama: “KORANG TAHU TAK?” atas tangan menabur kelopak. Menarik rasa ingin tahu |
-| C · Tarikh | `thumbnail_C_tarikh.jpg` | Kalendar 24–27 Disember + “4 HARI SAHAJA!”. Sesuai untuk hari-hari terakhir promosi |
+| **B · Harga (disyorkan)** | `thumbnail_v2_B_harga.jpg` | RM200 dipotong, **RM175 SAHAJA!**, JIMAT RM25 + jalur rakaman sauna di bawah. Paling jelas untuk jualan |
+| A · Hook | `thumbnail_v2_A_hook.jpg` | Bingkai pertama: “KORANG TAHU TAK?” atas tangan menabur kelopak |
+| C · Tarikh | `thumbnail_v2_C_tarikh.jpg` | Kalendar 24–27 Disember + “4 HARI SAHAJA!” |
+| D · Selepas sauna (baharu) | `thumbnail_v2_D_sauna.jpg` | Lelaki keluar sauna bertuala (badan diblur) + “TENANGKAN FIKIRAN”. Gunakan **hanya selepas kebenaran beliau diperoleh** |
+
+Thumbnail v1 (`thumbnail_A/B/C_*.jpg`) dikekalkan untuk perbandingan.
 
 Semua teks thumbnail berada dalam zon selamat 9:16 (tidak dilindungi butang TikTok/Reels).
 
@@ -26,9 +29,9 @@ Semua teks thumbnail berada dalam zon selamat 9:16 (tidak dilindungi butang TikT
 
 | Perkara | Status | Bukti |
 |---|---|---|
-| Durasi < 60 s (sasaran 50–59 s) | ✅ 57.0 s | ffprobe |
+| Durasi < 60 s (sasaran 50–59 s) | ✅ 57.0 s (v2) | ffprobe |
 | 1080×1920, 30 fps, MP4 H.264 | ✅ | ffprobe: h264 High, yuv420p, 30/1 |
-| Semua aurat ditutup, visual sopan | ✅ | `03_laporan_aurat_privasi.md` |
+| Semua aurat ditutup, visual sopan | ✅ v2: badan lelaki tidak berbaju ditutup blur berjejak setiap bingkai, wajah tidak diubah. ⚠️ Perlukan kebenaran lelaki tersebut | `03_laporan_aurat_privasi.md` |
 | Harga asal RM200 | ✅ | Babak 5 + VO |
 | Harga promosi RM175 | ✅ | Babak 5, 8 + VO |
 | Jimat RM25 | ✅ | Babak 5 |
@@ -44,7 +47,7 @@ Semua teks thumbnail berada dalam zon selamat 9:16 (tidak dilindungi butang TikT
 | Tiada dakwaan perubatan | ✅ | |
 | Tiada visual AI yang mengelirukan | ✅ Tiada visual AI digunakan | |
 | Kelantangan audio | ✅ −15.0 LUFS bersepadu | ebur128 |
-| Muzik latar berlesen | ❌ **Belum.** Perlukan trek berlesen daripada pihak Pak Su Den | `02_…md` §2.4 |
+| Muzik latar berlesen | ❌ **Belum** (v2 ada bunyi buih jakuzi daripada rakaman asal). Perlukan trek berlesen daripada pihak Pak Su Den | `02_…md` §2.4 |
 | Ketajaman HD | ⚠️ Sumber 480–576p dinaikkan skala. Perlukan fail asal untuk render akhir | `01_…md` §1.2 |
 
 Bunyi dan masa SFX telah **diukur** (onset/peak setiap fail dan kelantangan render), **bukan didengar** oleh telinga manusia. Sila dengar preview sebelum lulus.

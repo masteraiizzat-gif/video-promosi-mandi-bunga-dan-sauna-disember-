@@ -41,6 +41,12 @@
       }
       .emboss { filter: drop-shadow(0 3px 0 #6e5110) drop-shadow(0 6px 0 #4d380a) drop-shadow(0 14px 22px rgba(0, 0, 0, 0.6)); }
       .shadow-soft { text-shadow: 0 4px 18px rgba(0, 0, 0, 0.55); }
+      /* Global warm light leak drifting across the whole film */
+      #leak { position: absolute; inset: 0; pointer-events: none; z-index: 40; mix-blend-mode: screen; overflow: hidden; }
+      #leak-in { position: absolute; inset: 0; opacity: 0.28; }
+      .leak-blob { position: absolute; border-radius: 50%; }
+      #leak-a { left: -520px; top: -300px; width: 1100px; height: 1100px; background: radial-gradient(circle, rgba(255,190,110,0.9) 0%, rgba(255,150,80,0.35) 38%, rgba(255,150,80,0) 70%); }
+      #leak-b { left: 560px; top: 1150px; width: 980px; height: 980px; background: radial-gradient(circle, rgba(255,214,150,0.8) 0%, rgba(247,215,116,0.3) 40%, rgba(247,215,116,0) 70%); }
     </style>
   </head>
   <body>
@@ -58,6 +64,9 @@
       <!-- ===== Captions (lane 2) ===== -->
       <div id="captions" data-composition-id="captions" data-composition-src="compositions/captions.html" data-start="0" data-duration="57" data-track-index="2" data-track-kind="captions" data-width="1080" data-height="1920" style="z-index: 50"></div>
 
+      <!-- ===== Light leak (lane 3) ===== -->
+      <div id="leak" class="clip" data-start="0" data-duration="57" data-track-index="3" data-layout-ignore><div id="leak-in"><div id="leak-a" class="leak-blob"></div><div id="leak-b" class="leak-blob"></div></div></div>
+
       <!-- ===== Voice-over (lane 10): client's ElevenLabs take, split per line and placed per scene ===== -->
       <audio id="vo1" class="clip" src="assets/audio/voiceover.wav" data-start="0.3" data-duration="4.6" data-media-start="0" data-volume="1" data-track-index="10"></audio>
       <audio id="vo2" class="clip" src="assets/audio/voiceover.wav" data-start="7" data-duration="3.3" data-media-start="4.68" data-volume="1" data-track-index="10"></audio>
@@ -74,19 +83,19 @@
       <!-- ===== Sound effects (lanes 12-13). Starts are set so each first transient lands one frame after its picture ===== -->
       <audio id="sfx-open" class="clip" src="assets/sfx/impact-bass-1.mp3" data-start="0.02" data-duration="2" data-volume="0.55" data-track-index="12"></audio>
       <audio id="sfx-cut1" class="clip" src="assets/sfx/whoosh.mp3" data-start="1.7" data-duration="0.55" data-volume="0.45" data-track-index="13"></audio>
-      <audio id="sfx-cut2" class="clip" src="assets/sfx/whoosh-short.mp3" data-start="3" data-duration="0.55" data-volume="0.4" data-track-index="12"></audio>
-      <audio id="sfx-s2-in" class="clip" src="assets/sfx/whoosh-cinematic.mp3" data-start="4.2" data-duration="2.4" data-media-start="1.9" data-volume="0.5" data-track-index="12"></audio>
-      <audio id="sfx-logo" class="clip" src="assets/sfx/impact-bass-1.mp3" data-start="5.32" data-duration="2" data-volume="0.45" data-track-index="13"></audio>
+      <audio id="sfx-cut2" class="clip" src="assets/sfx/whoosh-short.mp3" data-start="2.6" data-duration="0.55" data-volume="0.4" data-track-index="12"></audio>
+      <audio id="sfx-s2-in" class="clip" src="assets/sfx/whoosh-cinematic.mp3" data-start="4.2" data-duration="2.4" data-media-start="1.9" data-volume="0.5" data-track-index="13"></audio>
+      <audio id="sfx-logo" class="clip" src="assets/sfx/impact-bass-1.mp3" data-start="5.32" data-duration="2" data-volume="0.45" data-track-index="12"></audio>
       <audio id="sfx-logo-shine" class="clip" src="assets/sfx/sparkle.mp3" data-start="6.1" data-duration="1.8" data-volume="0.35" data-track-index="14"></audio>
       <audio id="sfx-ribbon" class="clip" src="assets/sfx/pop.mp3" data-start="6.5" data-duration="0.7" data-volume="0.4" data-track-index="15"></audio>
       <audio id="sfx-s3-in" class="clip" src="assets/sfx/whoosh.mp3" data-start="10.97" data-duration="0.55" data-volume="0.35" data-track-index="12"></audio>
       <audio id="sfx-relaks" class="clip" src="assets/sfx/chime.mp3" data-start="11.05" data-duration="2.5" data-volume="0.3" data-track-index="13"></audio>
-      <audio id="sfx-segar" class="clip" src="assets/sfx/sparkle.mp3" data-start="14.62" data-duration="1.8" data-volume="0.28" data-track-index="12"></audio>
-      <audio id="sfx-nikmati" class="clip" src="assets/sfx/chime.mp3" data-start="16.32" data-duration="2.5" data-volume="0.26" data-track-index="13"></audio>
-      <audio id="sfx-s4-in" class="clip" src="assets/sfx/whoosh-cinematic.mp3" data-start="18.4" data-duration="2.4" data-media-start="1.9" data-volume="0.45" data-track-index="12"></audio>
-      <audio id="sfx-rehat" class="clip" src="assets/sfx/sparkle.mp3" data-start="19.42" data-duration="1.8" data-volume="0.25" data-track-index="13"></audio>
-      <audio id="sfx-sauna-cut" class="clip" src="assets/sfx/whoosh-short.mp3" data-start="22.47" data-duration="0.55" data-volume="0.3" data-track-index="13"></audio>
-      <audio id="sfx-tenang" class="clip" src="assets/sfx/chime.mp3" data-start="22.43" data-duration="2.5" data-volume="0.24" data-track-index="12"></audio>
+      <audio id="sfx-segar" class="clip" src="assets/sfx/sparkle.mp3" data-start="13.17" data-duration="1.8" data-volume="0.28" data-track-index="12"></audio>
+      <audio id="sfx-nikmati" class="clip" src="assets/sfx/chime.mp3" data-start="16.67" data-duration="2.5" data-volume="0.26" data-track-index="12"></audio>
+      <audio id="sfx-s4-in" class="clip" src="assets/sfx/whoosh-cinematic.mp3" data-start="18.4" data-duration="2.4" data-media-start="1.9" data-volume="0.45" data-track-index="13"></audio>
+      <audio id="sfx-rehat" class="clip" src="assets/sfx/sparkle.mp3" data-start="19.42" data-duration="1.8" data-volume="0.25" data-track-index="12"></audio>
+      <audio id="sfx-sauna-cut" class="clip" src="assets/sfx/whoosh-short.mp3" data-start="20.97" data-duration="0.55" data-volume="0.3" data-track-index="13"></audio>
+      <audio id="sfx-tenang" class="clip" src="assets/sfx/chime.mp3" data-start="22.6" data-duration="2.5" data-volume="0.24" data-track-index="12"></audio>
       <audio id="sfx-s5-in" class="clip" src="assets/sfx/whoosh.mp3" data-start="26.47" data-duration="0.55" data-volume="0.4" data-track-index="12"></audio>
       <audio id="sfx-old-price" class="clip" src="assets/sfx/pop.mp3" data-start="27.65" data-duration="0.7" data-volume="0.35" data-track-index="13"></audio>
       <audio id="sfx-strike" class="clip" src="assets/sfx/whoosh-short.mp3" data-start="28.37" data-duration="0.55" data-volume="0.4" data-track-index="13"></audio>
@@ -107,11 +116,27 @@
       <audio id="sfx-wa" class="clip" src="assets/sfx/notification.mp3" data-start="44.43" data-duration="1.6" data-volume="0.4" data-track-index="12"></audio>
       <audio id="sfx-s8-in" class="clip" src="assets/sfx/whoosh.mp3" data-start="49.47" data-duration="0.55" data-volume="0.4" data-track-index="12"></audio>
       <audio id="sfx-end-logo" class="clip" src="assets/sfx/impact-bass-1.mp3" data-start="49.7" data-duration="2" data-volume="0.4" data-track-index="13"></audio>
+      <audio id="sfx-cut3" class="clip" src="assets/sfx/whoosh-short.mp3" data-start="3.67" data-duration="0.55" data-volume="0.35" data-track-index="12"></audio>
+      <audio id="sfx-tub-cut" class="clip" src="assets/sfx/whoosh-short.mp3" data-start="14.17" data-duration="0.55" data-volume="0.25" data-track-index="13"></audio>
+      <audio id="sfx-tub-cut2" class="clip" src="assets/sfx/whoosh-short.mp3" data-start="24.87" data-duration="0.55" data-volume="0.28" data-track-index="13"></audio>
+      <!-- Jacuzzi bubbling from the bath clip's own sound, under the bather shots -->
+      <audio id="amb-jacuzzi-1" class="clip" src="assets/audio/jacuzzi_ambience.wav" data-start="14.2" data-duration="4.8" data-volume="0.6" data-fade-in="0.3" data-fade-out="0.6" data-track-index="14"></audio>
+      <audio id="amb-jacuzzi-2" class="clip" src="assets/audio/jacuzzi_ambience.wav" data-start="24.9" data-duration="1.6" data-media-start="0.6" data-volume="0.55" data-fade-out="0.4" data-track-index="14"></audio>
       <audio id="sfx-tagline" class="clip" src="assets/sfx/chime.mp3" data-start="51.4" data-duration="2.5" data-volume="0.3" data-track-index="12"></audio>
     </div>
     <script>
       window.__timelines = window.__timelines || {};
-      window.__timelines["main"] = gsap.timeline({ paused: true });
+      const tl = gsap.timeline({ paused: true });
+      // slow light-leak drift, a few warm swells on the big moments
+      tl.fromTo("#leak-a", { x: 0, y: 0, scale: 0.9 }, { x: 700, y: 520, scale: 1.25, duration: 28, ease: "sine.inOut" }, 0);
+      tl.to("#leak-a", { x: 120, y: 1300, scale: 0.95, duration: 29, ease: "sine.inOut" }, 28);
+      tl.fromTo("#leak-b", { x: 0, y: 0, scale: 1 }, { x: -760, y: -620, scale: 1.3, duration: 30, ease: "sine.inOut" }, 0);
+      tl.to("#leak-b", { x: -200, y: -1150, scale: 0.9, duration: 27, ease: "sine.inOut" }, 30);
+      [[0, 0.5], [11, 0.45], [19, 0.5], [29.3, 0.55], [49.5, 0.5]].forEach(([t, o]) => {
+        tl.to("#leak-in", { opacity: o, duration: 0.35, ease: "power2.out" }, t);
+        tl.to("#leak-in", { opacity: 0.28, duration: 1.2, ease: "power2.inOut" }, t + 0.35);
+      });
+      window.__timelines["main"] = tl;
     </script>
   </body>
 </html>

@@ -31,11 +31,25 @@
     .s6-check svg { width: 44px; height: 44px; flex: none; }
     #s6-c1 { top: 984px; }
     #s6-c2 { top: 1046px; }
+    /* lower footage band (real footage montage) */
+    #s6-band { position: absolute; left: 0; top: 1110px; width: 1080px; height: 810px; overflow: hidden;
+      -webkit-mask-image: linear-gradient(180deg, rgba(0,0,0,0) 0px, #000 280px); mask-image: linear-gradient(180deg, rgba(0,0,0,0) 0px, #000 280px); }
+    .s6-bshot { position: absolute; inset: 0; transform-origin: 50% 40%; }
+    .s6-bshot video { position: absolute; left: 0; top: 0; width: 1080px; height: 810px; object-fit: cover; }
+    #s6-bflash { position: absolute; inset: 0; background: #fff6dc; opacity: 0; }
+    #s6-bshade { position: absolute; left: 0; bottom: 0; width: 1080px; height: 300px; background: linear-gradient(0deg, rgba(6,18,46,0.6), rgba(6,18,46,0)); }
   </style>
   <div id="root" data-composition-id="s6-dates" data-width="1080" data-height="1920">
     <video id="s6-bg" class="clip" src="assets/footage/sauna_b_bg.mp4" data-start="0" data-duration="8" data-media-start="0" data-playback-rate="0.5" muted playsinline data-track-index="0"></video>
     <div id="s6-tint"></div>
 
+    <div id="s6-band" data-layout-ignore>
+      <div id="s6-b1" class="s6-bshot"><video id="s6-bv1" class="clip" src="assets/footage/man_tub_sit.mp4" data-start="0" data-duration="2.7" data-media-start="1.5" muted playsinline data-track-index="1" style="object-position: 50% 48%"></video></div>
+      <div id="s6-b2" class="s6-bshot"><video id="s6-bv2" class="clip" src="assets/footage/hook_petal_pov.mp4" data-start="2.7" data-duration="2.7" data-media-start="0.1" muted playsinline data-track-index="1" style="object-position: 50% 50%"></video></div>
+      <div id="s6-b3" class="s6-bshot"><video id="s6-bv3" class="clip" src="assets/footage/man_sauna_exit.mp4" data-start="5.4" data-duration="2.6" data-media-start="3.2" muted playsinline data-track-index="1" style="object-position: 50% 7%"></video></div>
+      <div id="s6-bshade"></div>
+      <div id="s6-bflash"></div>
+    </div>
     <div id="s6-kicker">TARIKH PROMOSI</div>
     <div id="s6-cal">
       <div class="hd">DISEMBER 2026</div>
@@ -84,6 +98,15 @@
       tl.fromTo("#s6-c1", { opacity: 0, x: -40 }, { opacity: 1, x: 0, duration: 0.4, ease: "power2.out" }, 5.8);
       tl.fromTo("#s6-c2", { opacity: 0, x: -40 }, { opacity: 1, x: 0, duration: 0.4, ease: "power2.out" }, 6.4);
       tl.to(["#s6-kicker", "#s6-cal", "#s6-hari", "#s6-date", "#s6-gender", "#s6-c1", "#s6-c2"], { opacity: 0, duration: 0.25, ease: "power2.in" }, 7.72);
+      // lower footage band: slow push on each shot, warm flash on the cuts
+      tl.fromTo("#s6-b1", { scale: 1.12 }, { scale: 1.02, duration: 2.7, ease: "power1.out" }, 0);
+      tl.fromTo("#s6-b2", { scale: 1.12 }, { scale: 1.02, duration: 2.7, ease: "power1.out" }, 2.7);
+      tl.fromTo("#s6-bflash", { opacity: 0 }, { opacity: 0.6, duration: 0.06, ease: "none", immediateRender: false }, 2.64);
+      tl.to("#s6-bflash", { opacity: 0, duration: 0.3, ease: "power2.out" }, 2.7);
+      tl.fromTo("#s6-b3", { scale: 1.12 }, { scale: 1.02, duration: 2.6, ease: "power1.out" }, 5.4);
+      tl.fromTo("#s6-bflash", { opacity: 0 }, { opacity: 0.6, duration: 0.06, ease: "none", immediateRender: false }, 5.34);
+      tl.to("#s6-bflash", { opacity: 0, duration: 0.3, ease: "power2.out" }, 5.4);
+      tl.fromTo("#s6-band", { opacity: 0, y: 60 }, { opacity: 1, y: 0, duration: 0.6, ease: "power2.out" }, 0);
       window.__timelines["s6-dates"] = tl;
     })();
   </script>

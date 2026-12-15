@@ -24,6 +24,14 @@
     #s8-tag span { display: inline-block; font-family: var(--font-serif); font-style: italic; font-weight: 900; font-size: 50px; line-height: 1.1; }
     #s8-sweep { position: absolute; top: -20px; left: -160px; width: 110px; height: 120px; transform: rotate(18deg); mix-blend-mode: overlay;
       background: linear-gradient(90deg, rgba(255,255,255,0) 0%, rgba(255,255,255,0.95) 50%, rgba(255,255,255,0) 100%); }
+    /* film strip of real footage under the card */
+    #s8-strip { position: absolute; left: 80px; top: 1370px; width: 920px; height: 380px; }
+    .s8-tile { position: absolute; top: 0; width: 290px; height: 360px; border-radius: 22px; overflow: hidden;
+      box-shadow: 0 0 0 3px #d4af37, 0 18px 34px rgba(0,0,0,0.55); }
+    .s8-tile video { position: absolute; left: 0; top: 0; width: 290px; height: 360px; object-fit: cover; }
+    #s8-t1 { left: 0; } #s8-t2 { left: 315px; } #s8-t3 { left: 630px; }
+    #s8-strip-cap { position: absolute; left: 80px; top: 1776px; width: 920px; text-align: center;
+      font-family: var(--font-sans); font-weight: 800; font-size: 26px; letter-spacing: 0.3em; color: #f7d774; }
   </style>
   <div id="root" data-composition-id="s8-closing" data-width="1080" data-height="1920">
     <div id="s8-dust" data-layout-ignore></div>
@@ -46,6 +54,12 @@
     </div>
     <div id="s8-c1" class="s8-chip">RM175 SAHAJA</div>
     <div id="s8-c2" class="s8-chip">24–27 DISEMBER 2026</div>
+    <div id="s8-strip" data-layout-ignore>
+      <div class="s8-tile" id="s8-t1"><video id="s8-v1" class="clip" src="assets/footage/man_sauna_exit.mp4" data-start="2.4" data-duration="5.1" data-media-start="0.4" muted playsinline data-track-index="1" style="object-position: 50% 22%"></video></div>
+      <div class="s8-tile" id="s8-t2"><video id="s8-v2" class="clip" src="assets/footage/bath_full.mp4" data-start="2.4" data-duration="5.1" data-media-start="1.0" muted playsinline data-track-index="2"></video></div>
+      <div class="s8-tile" id="s8-t3"><video id="s8-v3" class="clip" src="assets/footage/man_tub_sit.mp4" data-start="2.4" data-duration="5.1" data-media-start="0.5" muted playsinline data-track-index="3" style="object-position: 50% 55%"></video></div>
+    </div>
+    <div id="s8-strip-cap" data-layout-ignore>SAUNA &bull; MANDI BUNGA &bull; RELAKS</div>
     <div id="s8-tag" data-layout-allow-overflow><span class="gold-text">“Bukan Sekadar Rawatan”</span><div id="s8-sweep"></div></div>
   </div>
   <script>
@@ -73,6 +87,12 @@
       tl.fromTo("#s8-tag span", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.6, ease: "power3.out" }, 2.1);
       tl.fromTo("#s8-sweep", { x: 0 }, { x: 900, duration: 1.0, ease: "power2.inOut" }, 2.9);
       tl.fromTo("#s8-sweep", { x: 0 }, { x: 900, duration: 1.0, ease: "power2.inOut", immediateRender: false }, 5.2);
+      // film strip deals in one tile after another
+      tl.fromTo("#s8-t1", { opacity: 0, y: 80, rotation: -8 }, { opacity: 1, y: 0, rotation: -3, duration: 0.5, ease: "back.out(1.6)" }, 2.4);
+      tl.fromTo("#s8-t2", { opacity: 0, y: 80, rotation: 0 }, { opacity: 1, y: -14, rotation: 0, duration: 0.5, ease: "back.out(1.6)" }, 2.55);
+      tl.fromTo("#s8-t3", { opacity: 0, y: 80, rotation: 8 }, { opacity: 1, y: 0, rotation: 3, duration: 0.5, ease: "back.out(1.6)" }, 2.7);
+      tl.fromTo("#s8-strip", { scale: 1 }, { scale: 1.04, duration: 4.4, ease: "none" }, 3.1);
+      tl.fromTo("#s8-strip-cap", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.5, ease: "power2.out" }, 3.0);
       window.__timelines["s8-closing"] = tl;
     })();
   </script>

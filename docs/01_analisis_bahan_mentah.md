@@ -13,11 +13,11 @@
 | 3 | `WhatsApp Image 2026-12-14 at 8.05.13 PM.jpeg` | Foto | 960×1280 | Bakul rotan berisi kelopak mawar kuning/merah jambu + mangkuk limau purut, dipegang di tepi tab mandi | ✅ Digunakan (Babak 3) |
 | 4 | `WhatsApp Video 2026-12-14 at 8.05.14 PM.mp4` | Video | 576×768 potret, 50.2 s | Tab mandi kosong; tangan terapis (lengan baju hitam panjang) menabur kelopak bunga | ✅ Bahan utama (Babak 1, 2, 3, 7) |
 | 5 | `WhatsApp Video 2026-12-14 at 8.05.14 PM (2).mp4` | Video | 576×768 potret, 8.6 s | Pan kamera atas air mandian penuh kelopak bunga, tiada orang | ✅ Digunakan (latar Babak 5, kabur) |
-| 6 | `WhatsApp Video 2026-12-14 at 8.05.15 PM.mp4` | Video | 480×640 potret, 15.2 s | 0–4.2 s: kabin sauna kayu kosong. **4.4 s ke atas: lelaki berdada terdedah, bertuala sahaja** | ⚠️ Hanya 0.0–4.1 s digunakan |
+| 6 | `WhatsApp Video 2026-12-14 at 8.05.15 PM.mp4` | Video | 480×640 potret, 15.2 s | 0–4.2 s: kabin sauna kayu kosong. **4.4 s ke atas: lelaki berdada terdedah, bertuala sahaja** | ✅ v2: 0.0–4.1 s (kabin kosong) **dan 5.5–11.4 s (lelaki keluar sauna) dengan blur badan** |
 | 7 | `WhatsApp Video 2026-12-14 at 19.36.28.mp4` | Video (suntingan kasar) | 576×1024, 20.9 s | 0–6 s kelopak dalam air; 6.6–10.2 s kabin sauna; **11–15 s lelaki berdada terdedah dalam tab**; 15.9–20.9 s poster | ⚠️ Hanya 2.8–4.6 s dan 6.75–10.25 s digunakan; audio tidak digunakan |
-| 8 | `WhatsApp Video 2026-12-14 at 6.31.58 PM.mp4` | Video | 768×576, 5.9 s | **Lelaki berdada terdedah dalam jakuzi** | ❌ Ditolak keseluruhannya (aurat) |
-| 9 | `WhatsApp Video 2026-12-14 at 6.32.02 PM.mp4` | Video | 1024×576, 19.9 s | **Lelaki berdada terdedah berbaring dalam jakuzi berbuih** | ❌ Ditolak keseluruhannya (aurat) |
-| 10 | `WhatsApp Video 2026-12-14 at 6.32.04 PM.mp4` | Video | 768×576, 10.3 s | **Lelaki berdada/belakang terdedah dalam tab** | ❌ Ditolak keseluruhannya (aurat) |
+| 8 | `WhatsApp Video 2026-12-14 at 6.31.58 PM.mp4` | Video | 768×576, 5.9 s | **Lelaki berdada terdedah dalam jakuzi, menggosok dada** | ❌ Masih ditolak dalam v2 (gerakan menggosok dada tidak sesuai untuk iklan) |
+| 9 | `WhatsApp Video 2026-12-14 at 6.32.02 PM.mp4` | Video | 1024×576, 19.9 s | **Lelaki berdada terdedah berbaring dalam jakuzi berbuih** | ✅ v2: 0.2–4.6 s dan 15.0–19.8 s, kulit badan bawah dagu diblur |
+| 10 | `WhatsApp Video 2026-12-14 at 6.32.04 PM.mp4` | Video | 768×576, 10.3 s | **Lelaki berdada/belakang terdedah dalam tab** | ✅ v2: 4.4–10.2 s (duduk dalam tab kelopak) dengan blur dada & badan; 0–3.6 s (belakang terdedah) tidak digunakan |
 | 11 | `ElevenLabs_audio_elevenlabs-v4_Korang tahu tak_2026-12-14T12_01_00.mp3` | Voice-over | 28.2 s, mono | VO lelaki Bahasa Melayu (skrip dipendekkan – lihat 1.3) | ✅ Digunakan, dipecah kepada 7 baris |
 
 ## 1.2 Penilaian kualiti teknikal
@@ -25,7 +25,8 @@
 - **Resolusi rendah:** semua video ialah fail termampat WhatsApp (480p–576p). Untuk 1080×1920 ia telah dinaikkan skala 2.5–3× (lanczos) dengan penyahbisingan dan penajaman ringan. Hasilnya bersih tetapi agak lembut. **Untuk render akhir, mohon fail asal daripada telefon** (hantar sebagai *Document* di WhatsApp, atau muat naik terus ke Drive) supaya ketajaman meningkat.
 - **Gegaran:** `19.36.28.mp4` dan `8.05.15 PM.mp4` dipegang tangan dan sedikit bergegar, jadi kedua-duanya distabilkan (vid.stab).
 - **Cahaya:** ruang mandi sedikit kekuningan/gelap, jadi pendedahan dan imbangan putih dibetulkan. Sauna diberi gred hangat (amber), mandi bunga diberi gred lembut (floral).
-- **Audio rakaman:** `8.05.14 PM.mp4` mengandungi suara “Ya, tuang di sini, tuang di sini” (1.6–5.7 s), dan `19.36.28.mp4` mengandungi audio yang tidak diketahui sumbernya (kemungkinan muzik). **Tiada audio rakaman digunakan.**
+- **Audio rakaman (v2):** bunyi buih jakuzi daripada `6.32.02 PM.mp4` (15.0–19.8 s, tiada percakapan) digunakan sebagai bunyi suasana perlahan di bawah syot tab mandi.
+- **Audio rakaman:** `8.05.14 PM.mp4` mengandungi suara “Ya, tuang di sini, tuang di sini” (1.6–5.7 s), dan `19.36.28.mp4` mengandungi audio yang tidak diketahui sumbernya (kemungkinan muzik). Selain bunyi buih jakuzi di atas, tiada audio rakaman digunakan.
 
 ## 1.3 Transkripsi voice-over (ElevenLabs, 28.2 s)
 
