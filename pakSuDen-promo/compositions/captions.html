@@ -1,13 +1,13 @@
 <template>
   <style>
     #root { position: absolute; inset: 0; pointer-events: none; }
-    /* Caption band: bottom edge at y 1240 (inside the 9:16 safe area), centred in x 120-780 */
-    .cap { position: absolute; left: 120px; width: 660px; bottom: 680px; display: flex; justify-content: center; }
+    /* Caption band: bottom edge at y 1240, centred on the frame axis x=540, inside the lower safe column x 300-780 */
+    .cap { position: absolute; left: 300px; width: 480px; bottom: 680px; display: flex; justify-content: center; }
     .pill {
-      display: inline-block; max-width: 660px; text-align: center;
+      display: inline-block; max-width: 480px; text-align: center; text-wrap: balance;
       padding: 12px 26px 14px; border-radius: 18px;
       background: rgba(6, 18, 46, 0.62); border: 1.5px solid rgba(212, 175, 55, 0.55);
-      font-family: "Montserrat", sans-serif; font-weight: 800; font-size: 42px; line-height: 1.18;
+      font-family: "Montserrat", sans-serif; font-weight: 800; font-size: 40px; line-height: 1.18;
       color: #FFFDF8; letter-spacing: 0.005em; text-shadow: 0 2px 6px rgba(0,0,0,0.55);
     }
     .w { display: inline-block; }

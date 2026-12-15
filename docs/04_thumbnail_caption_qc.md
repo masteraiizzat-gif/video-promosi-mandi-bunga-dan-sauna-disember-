@@ -2,14 +2,14 @@
 
 ## 4.1 Cadangan thumbnail (fail dalam `preview/`)
 
-| Pilihan | Fail (v2) | Bila digunakan |
+| Pilihan | Fail (v3) | Bila digunakan |
 |---|---|---|
-| **B · Harga (disyorkan)** | `thumbnail_v2_B_harga.jpg` | RM200 dipotong, **RM175 SAHAJA!**, JIMAT RM25 + jalur rakaman sauna di bawah. Paling jelas untuk jualan |
-| A · Hook | `thumbnail_v2_A_hook.jpg` | Bingkai pertama: “KORANG TAHU TAK?” atas tangan menabur kelopak |
-| C · Tarikh | `thumbnail_v2_C_tarikh.jpg` | Kalendar 24–27 Disember + “4 HARI SAHAJA!” |
-| D · Selepas sauna (baharu) | `thumbnail_v2_D_sauna.jpg` | Lelaki keluar sauna bertuala (badan diblur) + “TENANGKAN FIKIRAN”. Gunakan **hanya selepas kebenaran beliau diperoleh** |
+| **B · Harga (disyorkan)** | `thumbnail_v3_B_harga.jpg` | RM200 dipotong, **RM175 SAHAJA!**, JIMAT RM25 + jalur rakaman sauna di bawah. Paling jelas untuk jualan |
+| A · Hook | `thumbnail_v3_A_hook.jpg` | Bingkai pertama: “KORANG TAHU TAK?” atas tangan menabur kelopak |
+| C · Tarikh | `thumbnail_v3_C_tarikh.jpg` | Kalendar 24–27 Disember + “4 HARI SAHAJA!” |
+| D · Selepas sauna (baharu) | `thumbnail_v3_D_sauna.jpg` | Lelaki keluar sauna bertuala (badan diblur) + “TENANGKAN FIKIRAN”. Gunakan **hanya selepas kebenaran beliau diperoleh** |
 
-Thumbnail v1 (`thumbnail_A/B/C_*.jpg`) dikekalkan untuk perbandingan.
+Thumbnail v1 dan v2 dikekalkan untuk perbandingan.
 
 Semua teks thumbnail berada dalam zon selamat 9:16 (tidak dilindungi butang TikTok/Reels).
 
@@ -29,7 +29,7 @@ Semua teks thumbnail berada dalam zon selamat 9:16 (tidak dilindungi butang TikT
 
 | Perkara | Status | Bukti |
 |---|---|---|
-| Durasi < 60 s (sasaran 50–59 s) | ✅ 57.0 s (v2) | ffprobe |
+| Durasi < 60 s (sasaran 50–59 s) | ✅ 57.0 s (v3) | ffprobe |
 | 1080×1920, 30 fps, MP4 H.264 | ✅ | ffprobe: h264 High, yuv420p, 30/1 |
 | Semua aurat ditutup, visual sopan | ✅ v2: badan lelaki tidak berbaju ditutup blur berjejak setiap bingkai, wajah tidak diubah. ⚠️ Perlukan kebenaran lelaki tersebut | `03_laporan_aurat_privasi.md` |
 | Harga asal RM200 | ✅ | Babak 5 + VO |
@@ -43,7 +43,8 @@ Semua teks thumbnail berada dalam zon selamat 9:16 (tidak dilindungi butang TikT
 | VO Bahasa Melayu Malaysia | ⚠️ Perlu didengar manusia: sebutan “Disember” dan “Khas/Terbuka” | `01_…md` §1.3 |
 | VO tamat sebelum 55 s | ✅ 53.2 s | |
 | Subtitle tepat & sepadan audio | ✅ Masa per perkataan daripada transkripsi, ejaan dibetulkan (Pak Su Den, Permas Jaya, Disember) | `subtitles.srt` |
-| Teks tidak dipotong UI TikTok/Reels | ✅ `hyperframes check --safe-zone tiktok`: lulus | |
+| Teks tidak dipotong UI TikTok/Reels | ✅ `hyperframes check --safe-zone tiktok`: lulus tanpa amaran zon selamat (v3) | |
+| Susunan teks kemas (v3) | ✅ Semua teks berpusat pada paksi x = 540; di bawah y 840 kandungan dalam lajur 300–780; sari kata dipusatkan & dibalut seimbang; saiz teks bacaan ≥ 28 px; kad penutup sengaja rata kiri | snapshot setiap babak |
 | Tiada dakwaan perubatan | ✅ | |
 | Tiada visual AI yang mengelirukan | ✅ Tiada visual AI digunakan | |
 | Kelantangan audio | ✅ −15.0 LUFS bersepadu | ebur128 |

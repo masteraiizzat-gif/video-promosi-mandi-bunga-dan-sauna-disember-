@@ -1,13 +1,13 @@
 # Video Promosi Akhir Tahun 2026: Pak Su Den (Mandi Bunga + Sauna)
 
-**Status: PREVIEW v2, untuk semakan & kelulusan pihak Pak Su Den. Belum render akhir.**
+**Status: PREVIEW v3, untuk semakan & kelulusan pihak Pak Su Den. Belum render akhir.**
 
-v2 (atas permintaan klien): video lebih kaya, dan kini menunjukkan lelaki **baru keluar dari sauna** dan **mandi dalam tab kelopak / jakuzi**, dengan badan yang tidak berbaju ditutup blur berjejak pada setiap bingkai (wajah tidak diubah). v1 dikekalkan dalam `preview/` untuk perbandingan.
+v2 (atas permintaan klien): video lebih kaya, dan kini menunjukkan lelaki **baru keluar dari sauna** dan **mandi dalam tab kelopak / jakuzi**, dengan badan yang tidak berbaju ditutup blur berjejak pada setiap bingkai (wajah tidak diubah). v3: susunan teks dan UI dikemaskan (semua teks berpusat pada satu paksi tengah, sari kata seimbang, kad kelayakan terapis, saiz teks minimum 28 px). v1 dan v2 dikekalkan dalam `preview/` untuk perbandingan.
 
 | | |
 |---|---|
-| ▶️ Preview | `preview/PakSuDen_Promo_AkhirTahun2026_PREVIEW_v2.mp4` (57.0 s · 1080×1920 · 30 fps · H.264) |
-| 🖼️ Thumbnail | `preview/thumbnail_v2_B_harga.jpg` (disyorkan), `thumbnail_v2_A_hook.jpg`, `thumbnail_v2_C_tarikh.jpg`, `thumbnail_v2_D_sauna.jpg` |
+| ▶️ Preview | `preview/PakSuDen_Promo_AkhirTahun2026_PREVIEW_v3.mp4` (57.0 s · 1080×1920 · 30 fps · H.264) |
+| 🖼️ Thumbnail | `preview/thumbnail_v3_B_harga.jpg` (disyorkan), `thumbnail_v3_A_hook.jpg`, `thumbnail_v3_C_tarikh.jpg`, `thumbnail_v3_D_sauna.jpg` |
 | 📝 Sari kata | `docs/subtitles.srt` |
 | 📄 Laporan | `docs/01_analisis_bahan_mentah.md` · `docs/02_storyboard_timeline.md` · `docs/03_laporan_aurat_privasi.md` · `docs/04_thumbnail_caption_qc.md` |
 | 🎬 Projek boleh sunting | `pakSuDen-promo/` (HyperFrames) |

@@ -1,6 +1,6 @@
 # 2. Storyboard, Rakaman Dipilih & Timeline Penyuntingan
 
-**Versi:** PREVIEW v2 (lebih kaya: rakaman lelaki selepas sauna & dalam tab dengan blur badan, jalur rakaman sebenar dalam setiap babak grafik, light leak, bunyi buih jakuzi)
+**Versi:** PREVIEW v3. Grid susun atur: satu paksi tengah x = 540 untuk semua teks berpusat; zon atas y 288–840 untuk tajuk; zon bawah y 840–1248 hanya dalam lajur x 300–780 (elak butang TikTok/Reels); sari kata di bawah, berpusat, tepi bawah y 1240. (v2: lebih kaya: rakaman lelaki selepas sauna & dalam tab dengan blur badan, jalur rakaman sebenar dalam setiap babak grafik, light leak, bunyi buih jakuzi)
 **Spesifikasi preview:** 1080×1920 (9:16) · 30 fps · H.264 High + AAC 48 kHz · **57.0 s** · kelantangan bersepadu −15.0 LUFS (sasaran media sosial −16 hingga −14)
 **Alat:** HyperFrames 0.10.43 (komposisi HTML + GSAP, render bingkai demi bingkai) + FFmpeg (gred warna, stabilisasi, slow-motion)
 

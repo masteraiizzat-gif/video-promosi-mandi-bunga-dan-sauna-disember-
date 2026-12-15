@@ -6,31 +6,33 @@
       background: linear-gradient(180deg, rgba(6,18,46,0.96) 0%, rgba(11,31,75,0.84) 45%, rgba(6,18,46,0.95) 100%); }
     #s6-kicker { position: absolute; left: 140px; top: 296px; width: 800px; text-align: center;
       font-family: var(--font-sans); font-weight: 800; font-size: 32px; letter-spacing: 0.32em; color: #f7d774; }
-    #s6-cal { position: absolute; left: 240px; top: 350px; width: 600px; height: 268px; border-radius: 26px; overflow: hidden;
+    #s6-cal { position: absolute; left: 240px; top: 344px; width: 600px; height: 230px; border-radius: 26px; overflow: hidden;
       background: #fffdf8; box-shadow: 0 0 0 3px #d4af37, 0 20px 44px rgba(0,0,0,0.55); }
-    #s6-cal .hd { height: 70px; display: flex; align-items: center; justify-content: center;
+    #s6-cal .hd { height: 60px; display: flex; align-items: center; justify-content: center;
       background: linear-gradient(180deg, #ff4b5c 0%, #d7263d 100%);
-      font-family: var(--font-sans); font-weight: 900; font-size: 38px; letter-spacing: 0.12em; color: #fffdf8; }
+      font-family: var(--font-sans); font-weight: 900; font-size: 34px; letter-spacing: 0.12em; color: #fffdf8; }
     #s6-cal .rings { position: absolute; top: -6px; left: 0; width: 600px; display: flex; justify-content: space-around; padding: 0 120px; }
     #s6-cal .rings i { display: block; width: 14px; height: 30px; border-radius: 7px; background: #0b1f4b; }
-    #s6-cal .days { display: flex; justify-content: center; gap: 16px; padding-top: 24px; }
-    .day { width: 120px; height: 150px; border-radius: 18px; display: flex; flex-direction: column; align-items: center; justify-content: center;
+    #s6-cal .days { display: flex; justify-content: center; gap: 16px; padding-top: 18px; }
+    .day { width: 120px; height: 132px; border-radius: 18px; display: flex; flex-direction: column; align-items: center; justify-content: center;
       background: linear-gradient(180deg, #0e2a63 0%, #0b1f4b 100%); box-shadow: inset 0 0 0 2px rgba(212,175,55,0.7); }
-    .day .n { font-family: var(--font-sans); font-weight: 900; font-size: 66px; line-height: 1; color: #fffdf8; }
-    .day .h { margin-top: 8px; font-family: var(--font-sans); font-weight: 700; font-size: 28px; color: #f7d774; }
-    #s6-hari { position: absolute; left: 140px; top: 650px; width: 800px; text-align: center;
+    .day .n { font-family: var(--font-sans); font-weight: 900; font-size: 58px; line-height: 1; color: #fffdf8; }
+    .day .h { margin-top: 4px; font-family: var(--font-sans); font-weight: 700; font-size: 28px; color: #f7d774; }
+    #s6-hari { position: absolute; left: 140px; top: 594px; width: 800px; text-align: center;
       font-family: var(--font-sans); font-weight: 900; font-size: 76px; line-height: 1.05; }
-    #s6-date { position: absolute; left: 140px; top: 752px; width: 800px; text-align: center;
+    #s6-date { position: absolute; left: 140px; top: 684px; width: 800px; text-align: center;
       font-family: var(--font-sans); font-weight: 800; font-size: 50px; color: #fffdf8; letter-spacing: 0.02em; }
-    #s6-gender { position: absolute; left: 150px; top: 862px; width: 600px; height: 92px; display: flex; align-items: center; justify-content: center; gap: 14px;
-      border-radius: 46px; background: linear-gradient(180deg, #fff1b8 0%, #f2cd5e 50%, #c99a2b 100%); box-shadow: 0 10px 24px rgba(0,0,0,0.45); }
-    #s6-gender svg { width: 54px; height: 54px; flex: none; }
-    #s6-gender span { white-space: nowrap; font-family: var(--font-sans); font-weight: 900; font-size: 30px; color: #0b1f4b; letter-spacing: 0.02em; }
-    .s6-check { position: absolute; left: 150px; width: 630px; display: flex; align-items: center; gap: 14px;
-      font-family: var(--font-sans); font-weight: 700; font-size: 30px; color: #fffdf8; white-space: nowrap; }
-    .s6-check svg { width: 44px; height: 44px; flex: none; }
-    #s6-c1 { top: 984px; }
-    #s6-c2 { top: 1046px; }
+    #s6-gender { position: absolute; left: 260px; top: 760px; width: 560px; height: 74px; display: flex; align-items: center; justify-content: center; gap: 14px;
+      border-radius: 37px; background: linear-gradient(180deg, #fff1b8 0%, #f2cd5e 50%, #c99a2b 100%); box-shadow: 0 10px 24px rgba(0,0,0,0.45); }
+    #s6-gender svg { width: 46px; height: 46px; flex: none; }
+    #s6-gender span { white-space: nowrap; font-family: var(--font-sans); font-weight: 900; font-size: 28px; color: #0b1f4b; letter-spacing: 0.02em; }
+    .s6-check { position: absolute; top: 862px; width: 236px; padding: 14px 6px 16px; border-radius: 22px;
+      display: flex; flex-direction: column; align-items: center; gap: 8px; text-align: center;
+      background: rgba(6,18,46,0.78); box-shadow: 0 0 0 2px rgba(212,175,55,0.75), 0 12px 26px rgba(0,0,0,0.45);
+      font-family: var(--font-sans); font-weight: 700; font-size: 28px; line-height: 1.16; letter-spacing: -0.025em; color: #fffdf8; }
+    .s6-check svg { width: 42px; height: 42px; flex: none; }
+    #s6-c1 { left: 300px; }
+    #s6-c2 { left: 544px; }
     /* lower footage band (real footage montage) */
     #s6-band { position: absolute; left: 0; top: 1110px; width: 1080px; height: 810px; overflow: hidden;
       -webkit-mask-image: linear-gradient(180deg, rgba(0,0,0,0) 0px, #000 280px); mask-image: linear-gradient(180deg, rgba(0,0,0,0) 0px, #000 280px); }
@@ -70,11 +72,11 @@
     </div>
     <div id="s6-c1" class="s6-check">
       <svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="none" stroke="#f7d774" stroke-width="3"/><path d="M14 25l7 7 14-15" fill="none" stroke="#f7d774" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      <span>Terapis berpengalaman &amp; terlatih</span>
+      <span>Terapis<br />berpengalaman<br />&amp; terlatih</span>
     </div>
     <div id="s6-c2" class="s6-check">
       <svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="none" stroke="#f7d774" stroke-width="3"/><path d="M14 25l7 7 14-15" fill="none" stroke="#f7d774" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      <span>Mempunyai persijilan berkaitan</span>
+      <span>Mempunyai<br />persijilan<br />berkaitan</span>
     </div>
   </div>
   <script>
@@ -95,8 +97,8 @@
       tl.fromTo("#s6-date", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power2.out" }, 3.5);
       // men & women (on "lelaki ... wanita"), therapists
       tl.fromTo("#s6-gender", { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.45, ease: "back.out(2)" }, 4.8);
-      tl.fromTo("#s6-c1", { opacity: 0, x: -40 }, { opacity: 1, x: 0, duration: 0.4, ease: "power2.out" }, 5.8);
-      tl.fromTo("#s6-c2", { opacity: 0, x: -40 }, { opacity: 1, x: 0, duration: 0.4, ease: "power2.out" }, 6.4);
+      tl.fromTo("#s6-c1", { opacity: 0, y: 30, scale: 0.9 }, { opacity: 1, y: 0, scale: 1, duration: 0.4, ease: "back.out(1.8)" }, 5.8);
+      tl.fromTo("#s6-c2", { opacity: 0, y: 30, scale: 0.9 }, { opacity: 1, y: 0, scale: 1, duration: 0.4, ease: "back.out(1.8)" }, 6.4);
       tl.to(["#s6-kicker", "#s6-cal", "#s6-hari", "#s6-date", "#s6-gender", "#s6-c1", "#s6-c2"], { opacity: 0, duration: 0.25, ease: "power2.in" }, 7.72);
       // lower footage band: slow push on each shot, warm flash on the cuts
       tl.fromTo("#s6-b1", { scale: 1.12 }, { scale: 1.02, duration: 2.7, ease: "power1.out" }, 0);
